@@ -29,6 +29,11 @@
 
 # 작업: AI Context 동기화 (Ongoing)
 
-- [ ] `.ai_context` 폴더 생성 및 관리 <!-- id: 33 -->
-- [ ] `task.md`, `implementation_plan.md` 동기화 <!-- id: 34 -->
-- [ ] Git 저장소 반영 <!-- id: 35 -->
+- [x] `.ai_context` 폴더 생성 및 관리 <!-- id: 33 -->
+- [x] `task.md`, `implementation_plan.md` 동기화 <!-- id: 34 -->
+- [x] Git 저장소 반영 <!-- id: 35 -->
+
+# 작업: 하이브리드 커리큘럼 전환 (Hybrid Vibe Model)
+
+- [x] 기존 교육 흐름(Existing Flow) + Vibe Context(20%) 구조 설계 <!-- id: 36 -->
+- [x] 신규 파일 작성 (`merged\머신러닝_엔지니어_하이브리드_커리큘럼.md`) <!-- id: 37 -->
