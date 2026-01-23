@@ -37,3 +37,10 @@
 
 - [x] 기존 교육 흐름(Existing Flow) + Vibe Context(20%) 구조 설계 <!-- id: 36 -->
 - [x] 신규 파일 작성 (`merged\머신러닝_엔지니어_하이브리드_커리큘럼.md`) <!-- id: 37 -->
+
+# 작업: 커리큘럼 재구성 (Vibe Methodology Integration)
+
+- [x] 원본 엑셀 데이터 기반 재초기화 (`merged\머신러닝 엔지니어(수정).md`) <!-- id: 38 -->
+- [ ] Module 1 첫 단원에 Vibe Coding 방법론 추가 <!-- id: 39 -->
+- [ ] '과정 개요'에 AI 활용 학습법 목표 추가 <!-- id: 40 -->
+- [ ] Git 저장소 동기화 <!-- id: 41 -->
